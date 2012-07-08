@@ -1,0 +1,1 @@
+Welcome to the sql-query-scripting-hook wiki!
