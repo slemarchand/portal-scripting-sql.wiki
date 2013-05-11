@@ -17,30 +17,48 @@ To install this application for your portal, go to the Liferay Marketplace:
 5. Enjoy ! 
 
 # Script samples
-`
---help
-`
-***
-`
-SELECT uuid, userId, emailAddress FROM User_
-`
+
+**Script**
+
+    --help
+
+**Output**
 
 ***
 
-`
--- format=csv
-SELECT uuid, userId, emailAddress FROM User_
-`
+**Script**
+
+    SELECT 
+        uuid, userId, emailAddress 
+    FROM 
+        User_
+
+**Output**
+
 
 ***
 
-`
--- format=csv
--- maxRows=1
-SELECT 
-    _id, articleId, structureId, templateId
-FROM
-    JournalArticle
-ORDER BY _id DESC
-`
+**Script**
+
+    -- format=csv
+    SELECT 
+        uuid, userId, emailAddress 
+    FROM 
+        User_
+
+**Output**
+
+***
+
+**Script**
+
+    -- format=csv
+    -- maxRows=1
+    SELECT 
+        _id, articleId, structureId, templateId
+    FROM
+        JournalArticle
+    ORDER BY _id DESC
+
+**Output**
  
