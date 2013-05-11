@@ -1,10 +1,10 @@
 Welcome to the sql-query-scripting-hook wiki!
 
-# Installation
+## Installation
 
 To install this application for your portal, go to the Liferay Marketplace: 
 
-# Usage 
+## Usage 
 
 1. Go to the **_Control Panel_** > **_Server_** category > **_Server Administration_** section > **_Script_** tab
 
@@ -16,7 +16,7 @@ To install this application for your portal, go to the Liferay Marketplace:
 
 5. Enjoy ! 
 
-# Script samples
+## Script samples
 
 **Script**
 
