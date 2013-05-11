@@ -35,7 +35,7 @@ To install this application for your portal, go to the Liferay Marketplace:
 
 **Output**
 
-![output_csv.png](output)
+![output](output_html.png)
 
 ***
 
