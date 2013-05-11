@@ -6,7 +6,7 @@ To install this application for your portal, go to the Liferay Marketplace:
 
 # Usage 
 
-1. Go to the **_Control Panel_** > **_Server_** category > **_Administration_** section > **_Script_** tab
+1. Go to the **_Control Panel_** > **_Server_** category > **_Server Administration_** section > **_Script_** tab
 
 2. Select **_Sql Query_** for the **_Language_** field
 
@@ -17,18 +17,30 @@ To install this application for your portal, go to the Liferay Marketplace:
 5. Enjoy ! 
 
 # Script samples
+`
+--help
+`
+***
+`
+SELECT uuid, userId, emailAddress FROM User_
+`
 
-`
-SELECT * FROM User_
-`
+***
 
 `
 -- format=csv
-SELECT * FROM User_
+SELECT uuid, userId, emailAddress FROM User_
 `
+
+***
 
 `
 -- format=csv
-SELECT * FROM User_
+-- maxRows=1
+SELECT 
+    _id, articleId, structureId, templateId
+FROM
+    JournalArticle
+ORDER BY _id DESC
 `
  
