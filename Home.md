@@ -4,6 +4,8 @@ Welcome to the sql-query-scripting-hook wiki!
 
 To install this application for your portal, go to the Liferay Marketplace: 
 
+![icon](https://github.com/photons/sql-query-scripting-hook/wiki/sql-query-scripting-icon.png)
+
 ## Usage 
 
 1. Go to the **_Control Panel_** > **_Server_** category > **_Server Administration_** section > **_Script_** tab
