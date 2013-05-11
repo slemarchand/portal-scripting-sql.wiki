@@ -67,6 +67,6 @@ To install this application for your portal, go to the Liferay Marketplace:
 
 **Output**
 
-![output](output_maxrows.png)
+![output](output_help.png)
 
 ***
