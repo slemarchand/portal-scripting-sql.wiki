@@ -20,14 +20,6 @@ To install this application for your portal, go to the Liferay Marketplace:
 
 **Script**
 
-    --help
-
-**Output**
-
-***
-
-**Script**
-
     SELECT 
         uuid, userId, emailAddress 
     FROM 
@@ -49,6 +41,8 @@ To install this application for your portal, go to the Liferay Marketplace:
 
 **Output**
 
+![output](output_csv.png)
+
 ***
 
 **Script**
@@ -62,4 +56,17 @@ To install this application for your portal, go to the Liferay Marketplace:
     ORDER BY _id DESC
 
 **Output**
- 
+
+![output](output_maxrows.png) 
+
+***
+
+**Script**
+
+    --help
+
+**Output**
+
+![output](output_maxrows.png)
+
+***
