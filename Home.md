@@ -4,7 +4,7 @@ Welcome to the sql-query-scripting-hook wiki!
 
 To install this application for your portal, go to the Liferay Marketplace: 
 
-![icon](https://github.com/photons/sql-query-scripting-hook/wiki/sql-query-scripting-icon.png)
+![icon](https://github.com/slemarchand/sql-query-scripting-hook/wiki/sql-query-scripting-icon.png)
 
 ## Usage 
 
@@ -29,7 +29,7 @@ To install this application for your portal, go to the Liferay Marketplace:
 
 **Output**
 
-![output](https://github.com/photons/sql-query-scripting-hook/wiki/output_html.png)
+![output](https://github.com/slemarchand/sql-query-scripting-hook/wiki/output_html.png)
 
 ***
 
@@ -43,7 +43,7 @@ To install this application for your portal, go to the Liferay Marketplace:
 
 **Output**
 
-![output](https://github.com/photons/sql-query-scripting-hook/wiki/output_csv.png)
+![output](https://github.com/slemarchand/sql-query-scripting-hook/wiki/output_csv.png)
 
 ***
 
@@ -59,7 +59,7 @@ To install this application for your portal, go to the Liferay Marketplace:
 
 **Output**
 
-![output](https://github.com/photons/sql-query-scripting-hook/wiki/output_maxrows.png) 
+![output](https://github.com/slemarchand/sql-query-scripting-hook/wiki/output_maxrows.png) 
 
 ***
 
@@ -69,6 +69,6 @@ To install this application for your portal, go to the Liferay Marketplace:
 
 **Output**
 
-![output](https://github.com/photons/sql-query-scripting-hook/wiki/output_help.png)
+![output](https://github.com/slemarchand/sql-query-scripting-hook/wiki/output_help.png)
 
 ***
