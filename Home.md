@@ -23,7 +23,7 @@ To install this application for your portal, go to the Liferay Marketplace:
 **Script**
 
     SELECT 
-        _uuid, userId, emailAddress 
+        uuid_, userId, emailAddress 
     FROM 
         User_
 
@@ -37,7 +37,7 @@ To install this application for your portal, go to the Liferay Marketplace:
 
     -- format=csv
     SELECT 
-        _uuid, userId, emailAddress 
+        uuid_, userId, emailAddress 
     FROM 
         User_
 
@@ -52,10 +52,10 @@ To install this application for your portal, go to the Liferay Marketplace:
     -- format=csv
     -- maxRows=1
     SELECT 
-        _id, articleId, structureId, templateId
+        id_, articleId, structureId, templateId
     FROM
         JournalArticle
-    ORDER BY _id DESC
+    ORDER BY id_ DESC
 
 **Output**
 
