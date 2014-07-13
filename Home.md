@@ -4,7 +4,7 @@ Welcome to the sql-query-scripting-hook wiki!
 
 To install this application for your portal, go to the Liferay Marketplace: 
 
-![icon](https://github.com/slemarchand/sql-query-scripting-hook/wiki/sql-query-scripting-icon.png)
+[![icon](https://github.com/slemarchand/sql-query-scripting-hook/wiki/sql-query-scripting-icon.png)](http://www.liferay.com/fr/marketplace/-/mp/application/24615790)
 
 ## Usage 
 
