@@ -8,7 +8,7 @@ To install this application for your portal, go to the Liferay Marketplace:
 
 ## Usage 
 
-1. Go to the **_Control Panel_** > **_Server_** category > **_Server Administration_** section > **_Script_** tab
+1. Go to the **_Control Panel_** > **_Configuration_** category > **_Server Administration_** section > **_Script_** tab
 
 2. Select **_Sql Query_** for the **_Language_** field
 
@@ -23,13 +23,13 @@ To install this application for your portal, go to the Liferay Marketplace:
 **Script**
 
     SELECT 
-        uuid, userId, emailAddress 
+        _uuid, userId, emailAddress 
     FROM 
         User_
 
 **Output**
 
-![output](https://github.com/slemarchand/sql-query-scripting-hook/wiki/output_html.png)
+![output](https://github.com/slemarchand/sql-query-scripting-hook/wiki/output_html.PNG)
 
 ***
 
@@ -37,13 +37,13 @@ To install this application for your portal, go to the Liferay Marketplace:
 
     -- format=csv
     SELECT 
-        uuid, userId, emailAddress 
+        _uuid, userId, emailAddress 
     FROM 
         User_
 
 **Output**
 
-![output](https://github.com/slemarchand/sql-query-scripting-hook/wiki/output_csv.png)
+![output](https://github.com/slemarchand/sql-query-scripting-hook/wiki/output_csv.PNG)
 
 ***
 
@@ -59,7 +59,7 @@ To install this application for your portal, go to the Liferay Marketplace:
 
 **Output**
 
-![output](https://github.com/slemarchand/sql-query-scripting-hook/wiki/output_maxrows.png) 
+![output](https://github.com/slemarchand/sql-query-scripting-hook/wiki/output_maxrows.PNG) 
 
 ***
 
@@ -69,6 +69,6 @@ To install this application for your portal, go to the Liferay Marketplace:
 
 **Output**
 
-![output](https://github.com/slemarchand/sql-query-scripting-hook/wiki/output_help.png)
+![output](https://github.com/slemarchand/sql-query-scripting-hook/wiki/output_help.PNG)
 
 ***
