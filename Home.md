@@ -1,4 +1,4 @@
-Welcome to the sql-query-scripting-hook wiki!
+Welcome to the portal-scripting-sql wiki!
 
 ## Installation
 
