@@ -43,7 +43,7 @@ To install this application for your portal, go to the Liferay Marketplace:
 
 **Output**
 
-![output](https://github.com/slemarchand/sql-query-scripting-hook/wiki/output_csv.PNG)
+![output](https://github.com/slemarchand/portal-scripting-sql/wiki/output_csv.PNG)
 
 ***
 
@@ -59,7 +59,7 @@ To install this application for your portal, go to the Liferay Marketplace:
 
 **Output**
 
-![output](https://github.com/slemarchand/sql-query-scripting-hook/wiki/output_maxrows.PNG) 
+![output](https://github.com/slemarchand/portal-scripting-sql/wiki/output_maxrows.PNG) 
 
 ***
 
@@ -69,6 +69,6 @@ To install this application for your portal, go to the Liferay Marketplace:
 
 **Output**
 
-![output](https://github.com/slemarchand/sql-query-scripting-hook/wiki/output_help.PNG)
+![output](https://github.com/slemarchand/portal-scripting-sql/wiki/output_help.PNG)
 
 ***
