@@ -4,13 +4,13 @@ Welcome to the sql-query-scripting-hook wiki!
 
 To install this application for your portal, go to the Liferay Marketplace: 
 
-[![icon](https://github.com/slemarchand/sql-query-scripting-hook/wiki/sql-query-scripting-icon.png)](http://www.liferay.com/fr/marketplace/-/mp/application/24615790)
+[![icon](https://github.com/slemarchand/portal-scripting-sql/wiki/sql-query-scripting-icon.png)](http://www.liferay.com/fr/marketplace/-/mp/application/24615790)
 
 ## Usage 
 
 1. Go to the **_Control Panel_** > **_Configuration_** category > **_Server Administration_** section > **_Script_** tab
 
-2. Select **_Sql Query_** for the **_Language_** field
+2. Select **_Sql_** for the **_Language_** field
 
 3. Write your SQL query in the **_Script_** text area
 
